@@ -19,7 +19,7 @@ vim ~/.ssh/config
 Add the following lines to the file:
 
 ```bash
-Host teamwork-test
+Host <preferred-ssh-name>
     User <username>
     HostName <ip-address>
     IdentityFile ~/.ssh/<your-private-key-name>
@@ -33,6 +33,6 @@ These steps will enable secure and convenient access to your remote server. Enjo
 
 :tada: Then you can connect to the server successfully in this way:
 ```bash
-ssh teamwork-test
+ssh <preferred-ssh-name>
 ````
 
