@@ -21,6 +21,7 @@ Add the following lines to the file:
 ```bash
 Host <preferred-ssh-name>
     User <username>
+    Port <port>
     HostName <ip-address>
     IdentityFile ~/.ssh/<your-private-key-name>
 ````
